@@ -1,29 +1,56 @@
-🔭 I am currently working as a Lead Data Scientist, leading AI/ML initiatives in the financial domain. I focus on building end-to-end machine learning pipelines, scalable LLM-powered systems, and production-grade AI solutions on cloud platforms like AWS and GCP.
+# Swapnil Mahure
 
-🌱 I have 12+ years of experience in software development, with 7+ years specializing in data science and AI/ML. My background spans finance, banking, and edtech, where I have built predictive models, NLP solutions, and experimentation platforms that drive business decisions.
+**Applied AI Architect | Machine Learning Engineer | AI Systems Engineering**
 
-👯 I am passionate about quant research and exploring opportunities in AI agents, generative AI, and fintech innovation. I also mentor aspiring data scientists and collaborate on open-source ML projects.
+I design and build reliable AI systems, with a focus on agentic architectures, LLM infrastructure, evaluation frameworks, and enterprise AI solutions.
 
-📝 I occasionally share insights on ML, AI agents, and productionizing models on my blog and LinkedIn.
+My work spans the AI engineering lifecycle, from model development and system architecture to deployment, optimization, reliability, and governance.
 
-💬 Ask me about Machine Learning, LLMs, Generative AI, MLOps, A/B Testing, and Quantitative Modeling
+## Featured Projects
 
-📫 How to reach me: [swapnil.e.mahure@gmail.com]
+| Project | Focus |
+|---|---|
+| [Agent Reliability](https://github.com/swapyface/agent-reliability) | Agent evaluation, fault injection, bounded recovery, policy enforcement, observability, and regression testing |
+| [LLM Inference Engine](https://github.com/swapyface/llm-inference-engine) | Decoder-only inference, KV caching, continuous batching, memory management, and model serving |
 
-📄 Know about my experiences: [https://www.linkedin.com/in/swapyface/]
+## Areas of Focus
 
-### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+- **Agentic AI Systems:** Agent orchestration, harness engineering, context engineering, memory, and tool integration.
+- **AI Reliability & Safety:** Evaluation frameworks, fault tolerance, guardrails, authorization, and observability.
+- **LLM Infrastructure:** Inference optimization, request scheduling, caching, model serving, and distributed systems.
+- **Applied Machine Learning:** Deep learning, NLP, information retrieval, and time-series modeling.
+- **Enterprise AI Architecture:** Scalable AI platforms, reusable infrastructure, governance, and production integration.
 
----
+## Selected Engineering Results
 
-### 🧩 LeetCode Stats
+- **Agent Reliability:** Improved task completion from 50.94% to 92.45% through bounded recovery in a synthetic scripted-policy benchmark.
+- **Inference Optimization:** Demonstrated an 8.39× median speedup using KV caching in a controlled CPU inference experiment.
+- **Continuous Batching:** Achieved 1.54× throughput relative to serial execution in a synthetic scheduling benchmark.
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/swapyface?theme=dark&font=Karma&ext=heatmap)](https://leetcode.com/swapyface/)
+Experimental protocols, implementation details, and limitations are documented in the respective repositories.
 
-![LeetCode Badge](https://img.shields.io/badge/LeetCode-swapyface-FFA116?logo=leetcode&logoColor=white)
+## Technical Expertise
+
+**Languages:** Python, SQL, Scala
+
+**Machine Learning:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, LightGBM
+
+**Generative AI:** LLMs, Agentic AI, MCP, RAG, LangChain, LLM Evaluation
+
+**Infrastructure:** AWS, Azure, Docker, Kubernetes, CI/CD, MLOps
+
+## Current Interests
+
+- Reliable autonomous AI systems
+- Efficient LLM inference and distributed training
+- Evaluation methodologies for stateful agents
+- AI security and runtime policy enforcement
+- Production-grade AI infrastructure
+
+## Engineering Principles
+
+- Measure before optimizing.
+- Design for failure and recovery.
+- Make experiments reproducible.
+- Enforce security at system boundaries.
+- Document architectural decisions and trade-offs.
