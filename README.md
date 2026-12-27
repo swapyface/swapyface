@@ -12,6 +12,9 @@ My work spans the AI engineering lifecycle, from model development and system ar
 |---|---|
 | [Agent Reliability](https://github.com/swapyface/agent-reliability) | Agent evaluation, fault injection, bounded recovery, policy enforcement, observability, and regression testing |
 | [LLM Inference Engine](https://github.com/swapyface/llm-inference-engine) | Decoder-only inference, KV caching, continuous batching, memory management, and model serving |
+| [Agent Execution Runtime](https://github.com/swapyface/agent-execution-runtime) | Durable execution, DAG orchestration, approvals, context budgets, tracing, replay, backpressure, and authenticated HTTP serving |
+| [Distributed LLM Training](https://github.com/swapyface/distributed-llm-training) | Single-node CPU PyTorch training, data, full-shard and tensor parallelism, mixed precision, and checkpoint recovery |
+| [LLM Post-Training & Alignment](https://github.com/swapyface/llm-post-training-alignment) | Synthetic SFT, LoRA, reward modeling, DPO, PPO, GRPO, and evaluation |
 
 ## Areas of Focus
 
@@ -26,8 +29,11 @@ My work spans the AI engineering lifecycle, from model development and system ar
 - **Agent Reliability:** Improved task completion from 50.94% to 92.45% through bounded recovery in a synthetic scripted-policy benchmark.
 - **Inference Optimization:** Demonstrated an 8.39× median speedup using KV caching in a controlled CPU inference experiment.
 - **Continuous Batching:** Achieved 1.54× throughput relative to serial execution in a synthetic scheduling benchmark.
+- **Durable Runtime:** Observed no duplicate effects across 40 subprocess crash cases in a controlled recovery benchmark.
+- **Distributed Training:** Demonstrated a 50% reduction in persistent tensor payload, with a measured throughput trade-off in a CPU benchmark.
+- **Post-Training:** Reduced synthetic SFT negative log-likelihood from 7.6005 to 2.7159; strict exact-match evaluation remained zero across evaluated policies.
 
-Experimental protocols, implementation details, and limitations are documented in the respective repositories.
+Experimental protocols, implementation details, benchmark charts, demonstrations, and limitations are documented in the respective repositories.
 
 ## Technical Expertise
 
