@@ -1,28 +1,16 @@
-# Swapnil Mahure — Staff Applied AI Architect
+# Swapnil Mahure Staff Applied AI Architect @IBM
 
 Staff Applied AI Architect with 13+ years of experience designing production machine learning, hybrid retrieval, and multi-agent systems across regulated financial services, insurance, and education.
-Focused on bridging frontier foundation models and enterprise reliability specializing in Model Context Protocol (MCP) standardization, context engineering, deterministic tool execution, and eval-driven model governance.
+Focused on bridging frontier foundation models and enterprise reliability—specializing in Model Context Protocol (MCP) standardization, context engineering, deterministic tool execution, and eval-driven model governance.
 
-**Core Architecture & Focus Areas**
 
-• Multi-Agent Orchestration & Context Engineering: Designing multi-step agentic workflows, unified context layers, and human-in-the-loop governance for high-stakes enterprise operations.
-• Model Context Protocol (MCP) & Deterministic Tooling: Building authenticated, schema-validated MCP servers that pair LLM planning with deterministic pricing, calculation, and database execution to eliminate numerical hallucinations.
-• Hybrid Graph-Vector Retrieval: Fusing dense semantic embeddings with knowledge-graph relationships via Reciprocal Rank Fusion (RRF) for high-recall, multi-hop reasoning.
-• Eval-Driven Reliability & Token Economics: Establishing golden-dataset evaluation harnesses, continuous drift monitoring, prompt caching, and semantic model routing to meet strict Model Risk Management (MRM) standards while optimizing p95 latency and inference spend.
+• **LinkedIn:** https:www.linkedin.com/in/swapyface
+• **Hugging Face:** https:www.huggingface.co/Swapy17
+• **Email:** swapnil.e.mahure@gmail.com
 
-Featured Open-Source & Technical Work
-
-• LoRA & QLoRA Fine-Tuning Guide & Model: Parameter-efficient fine-tuning implementation and technical walkthrough for memory-constrained domain adaptation.
-• Multi-Agent Research & Synthesis Architecture: Stateful multi-agent workflow orchestrating iterative research, structured synthesis, and automated quality checks.
-
-Connect
-
-• **LinkedIn:** https:\\www.linkedin.com/in/swapyface
-• Hugging Face: https:\\www.huggingface.co/Swapy17
-• Email: swapnil.e.mahure@gmail.com
 ## AI Systems Engineering Portfolio
 
-Five independently runnable reference implementations spanning the AI engineering lifecycle.
+Five independently runnable reference implementations spanning the full AI lifecycle—from distributed pretraining and post-training alignment to paged KV-cache inference, durable execution, and fault-injected agent evaluation.
 
 ```mermaid
 flowchart TD
@@ -51,15 +39,8 @@ The dashed arrows describe conceptual lifecycle relationships, not implemented c
 | [Distributed LLM Training](https://github.com/swapyface/distributed-llm-training) | Single-node CPU PyTorch training, data, full-shard and tensor parallelism, mixed precision, and checkpoint recovery |
 | [LLM Post-Training & Alignment](https://github.com/swapyface/llm-post-training-alignment) | Synthetic SFT, LoRA, reward modeling, DPO, PPO, GRPO, and evaluation |
 
-## Areas of Focus
 
-- **Agentic AI Systems:** Agent orchestration, harness engineering, context engineering, memory, and tool integration.
-- **AI Reliability & Safety:** Evaluation frameworks, fault tolerance, guardrails, authorization, and observability.
-- **LLM Infrastructure:** Inference optimization, request scheduling, caching, model serving, and distributed systems.
-- **Applied Machine Learning:** Deep learning, NLP, information retrieval, and time-series modeling.
-- **Enterprise AI Architecture:** Scalable AI platforms, reusable infrastructure, governance, and production integration.
-
-## Selected Engineering Results
+## Selected Engineering Benchmarks
 
 - **Agent Reliability:** Improved task completion from 50.94% to 92.45% through bounded recovery in a synthetic scripted-policy benchmark.
 - **Inference Optimization:** Demonstrated an 8.39× median speedup using KV caching in a controlled CPU inference experiment.
@@ -68,30 +49,22 @@ The dashed arrows describe conceptual lifecycle relationships, not implemented c
 - **Distributed Training:** Demonstrated a 50% reduction in persistent tensor payload, with a measured throughput trade-off in a CPU benchmark.
 - **Post-Training:** Reduced synthetic SFT negative log-likelihood from 7.6005 to 2.7159; strict exact-match evaluation remained zero across evaluated policies.
 
-Experimental protocols, implementation details, benchmark charts, demonstrations, and limitations are documented in the respective repositories.
+**Core Architecture & Focus Areas**
 
-## Technical Expertise
+• Multi-Agent Orchestration & Context Engineering: Designing durable DAG workflows, bounded context assembly, scoped memory, and human-in-the-loop approvals for regulated enterprises.
+• Model Context Protocol (MCP) & Deterministic Tooling: Building authenticated, schema-validated MCP servers that pair LLM planning with deterministic pricing, calculation, and database execution.
+• Hybrid Graph-Vector Retrieval: Fusing dense semantic search with knowledge-graph relationships via Reciprocal Rank Fusion (RRF) for high-recall, multi-hop reasoning.
+• Eval-Driven Reliability & Token Economics: Establishing golden-dataset evaluation harnesses, fault-injection suites, drift monitoring, prompt caching, and semantic model routing to meet strict Model Risk Management (MRM) standards.
 
-**Languages:** Python, SQL, Scala
+**Technical Expertise**
 
-**Machine Learning:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, LightGBM
+• Agentic & Eval Systems: Model Context Protocol (MCP), FastMCP, LangGraph, Harness Engineering, Fault Injection, Deterministic Replay, OTLP Observability, Ragas, TruLens
+• LLM Infrastructure & Training: PyTorch, KV/Prefix Caching, Continuous Batching, FSDP / Tensor Parallelism, SFT, LoRA / QLoRA, DPO, PPO, GRPO
+• Retrieval & Serving: Hybrid RAG (Vector + Graph), RRF, Neo4j, Azure AI Search, Pinecone, FastAPI, Docker, Kubernetes, AWS, Azure, Spark, Kafka
 
-**Generative AI:** LLMs, Agentic AI, MCP, RAG, LangChain, LLM Evaluation
+**Engineering Principles**
 
-**Infrastructure:** AWS, Azure, Docker, Kubernetes, CI/CD, MLOps
-
-## Current Interests
-
-- Reliable autonomous AI systems
-- Efficient LLM inference and distributed training
-- Evaluation methodologies for stateful agents
-- AI security and runtime policy enforcement
-- Production-grade AI infrastructure
-
-## Engineering Principles
-
-- Measure before optimizing.
-- Design for failure and recovery.
-- Make experiments reproducible.
-- Enforce security at system boundaries.
-- Document architectural decisions and trade-offs.
+• Measure before optimizing.
+• Design for failure, idempotency, and bounded recovery.
+• Make benchmarks reproducible and retain negative outcomes.
+• Enforce authorization and schema validation at system boundaries.
