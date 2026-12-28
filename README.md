@@ -1,11 +1,25 @@
-# Swapnil Mahure
+# Swapnil Mahure — Staff Applied AI Architect
 
-**Applied AI Architect | Machine Learning Engineer | AI Systems Engineering**
+Staff Applied AI Architect with 13+ years of experience designing production machine learning, hybrid retrieval, and multi-agent systems across regulated financial services, insurance, and education.
+Focused on bridging frontier foundation models and enterprise reliability specializing in Model Context Protocol (MCP) standardization, context engineering, deterministic tool execution, and eval-driven model governance.
 
-I design and build reliable AI systems, with a focus on agentic architectures, LLM infrastructure, evaluation frameworks, and enterprise AI solutions.
+**Core Architecture & Focus Areas**
 
-My work spans the AI engineering lifecycle, from model development and system architecture to deployment, optimization, reliability, and governance.
+• Multi-Agent Orchestration & Context Engineering: Designing multi-step agentic workflows, unified context layers, and human-in-the-loop governance for high-stakes enterprise operations.
+• Model Context Protocol (MCP) & Deterministic Tooling: Building authenticated, schema-validated MCP servers that pair LLM planning with deterministic pricing, calculation, and database execution to eliminate numerical hallucinations.
+• Hybrid Graph-Vector Retrieval: Fusing dense semantic embeddings with knowledge-graph relationships via Reciprocal Rank Fusion (RRF) for high-recall, multi-hop reasoning.
+• Eval-Driven Reliability & Token Economics: Establishing golden-dataset evaluation harnesses, continuous drift monitoring, prompt caching, and semantic model routing to meet strict Model Risk Management (MRM) standards while optimizing p95 latency and inference spend.
 
+Featured Open-Source & Technical Work
+
+• LoRA & QLoRA Fine-Tuning Guide & Model: Parameter-efficient fine-tuning implementation and technical walkthrough for memory-constrained domain adaptation.
+• Multi-Agent Research & Synthesis Architecture: Stateful multi-agent workflow orchestrating iterative research, structured synthesis, and automated quality checks.
+
+Connect
+
+• **LinkedIn:** https:\\www.linkedin.com/in/swapyface
+• Hugging Face: https:\\www.huggingface.co/Swapy17
+• Email: swapnil.e.mahure@gmail.com
 ## AI Systems Engineering Portfolio
 
 Five independently runnable reference implementations spanning the AI engineering lifecycle.
